@@ -1,1 +1,1 @@
-Welcome to the SGBL-OF-ESGR wiki!
+**Bienvenue sur le wiki SGBL OF ESGR !**
